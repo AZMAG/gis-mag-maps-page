@@ -1,5 +1,7 @@
 # gis-mag-maps-page
 
+❌ This project is no longer maintained and is now deactivated and archived
+
 [![Website](https://img.shields.io/website?url=https://maps.azmag.gov/%2F&label=website&style=flat-square)](https://maps.azmag.gov/)
 [![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/AZMAG/gis-mag-maps-page?&logo=github&style=flat-square)](https://github.com/AZMAG/gis-mag-maps-page/releases)
 ![GitHub Release Date](https://img.shields.io/github/release-date/AZMAG/gis-mag-maps-page?&logo=github&style=flat-square)
@@ -17,9 +19,9 @@ This JavaScript web-page was developed by MAG staff for MAG member agencies and 
 
 `planning` `regional` `Maricopa County` `Pinal County` `State` `Arizona` `MAG` `MPO` `COG` `maps` `GIS` `ESRI` `#MAGmaps`
 
-## Version | 6.8.0
+## Version | 6.8.1
 
-- **Updated** | 2026-11-02
+- **Updated** | 2026-12-24
 - **Created** | 2014-10-21
 
 Releases will be numbered with the following format: **`<major>.<minor>.<patch>`**
